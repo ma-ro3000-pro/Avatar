@@ -1,0 +1,87 @@
+*{
+    padding: 0;
+    margin:0;
+}
+a{
+    color: white;
+    text-decoration: none;/* remove the lines under links  */
+}
+body{
+    background-image: linear-gradient(to right, #01022d , #000);
+    display: flex;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-image:linear-gradient(to right, #01033de5, #00000088) ,url(bk.webp)  ;
+    width: 95%;
+    height: 640px;
+    background-position: center;
+    border-radius: 15px ;
+    
+}
+.container:hover{
+    background-image:linear-gradient(to right, #01033de5, transparent/*لو وقفت علي اللون دا يختفي */) ,url(bk.webp)  ;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px ;
+
+}
+
+.logo{
+    font-size: 30px ;
+    text-transform: uppercase;/* make the word uppercase   */
+}
+ul{
+    font-size: 20px ;
+    width: 60%;
+    list-style:none;
+    display: flex;
+    justify-content: space-evenly; /*it will not worked if u give ul width */ 
+}
+
+ul a{
+    border-bottom: 2px solid transparent;
+}
+ul a:hover {
+    border-bottom: 2px solid white;
+}
+ 
+.content{
+    width: 50%;
+    padding: 30px ;
+    margin-top: 50px ;
+    color: white;
+}
+.content h2 {
+    font-size: 100px ;
+    text-transform: uppercase;
+}
+.content p{
+    letter-spacing: 2px ;
+    width: 350px ;
+}
+
+.content button{
+    font-size: 30px ;
+    padding: 10px ;
+    border-radius: 10px ;
+    margin-top: 8px ;
+}
+.content button:hover{
+    background-color: transparent;
+    color: white;
+    border-color: white;
+}
+
+
+
